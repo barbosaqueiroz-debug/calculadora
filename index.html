@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora Pastel Retro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="calculator">
+        <div class="screen-container">
+            <input type="text" id="display" value="0" readonly>
+        </div>
+
+        <div class="top-panel">
+            <div class="solar-panel"></div>
+            <div class="top-actions">
+                <button class="btn btn-orange" onclick="clearEntry()">CE</button>
+                <button class="btn btn-orange" onclick="allClear()">AC</button>
+            </div>
+        </div>
+
+        <div class="buttons-grid">
+            <button class="btn btn-green" onclick="appendOp('M+')">M+</button>
+            <button class="btn btn-green" onclick="appendOp('M-')">M-</button>
+            <button class="btn btn-green" onclick="appendOp('MRC')">MRC</button>
+            <button class="btn btn-green" onclick="appendOp('GT')">GT</button>
+            <button class="btn btn-green" onclick="backspace()">➔</button>
+
+            <button class="btn btn-yellow" onclick="appendNum('7')">7</button>
+            <button class="btn btn-yellow" onclick="appendNum('8')">8</button>
+            <button class="btn btn-yellow" onclick="appendNum('9')">9</button>
+            <button class="btn btn-yellow" onclick="setOperator('/')">÷</button>
+            <button class="btn btn-yellow" onclick="calcSqrt()">√</button>
+
+            <button class="btn btn-pink" onclick="appendNum('4')">4</button>
+            <button class="btn btn-pink" onclick="appendNum('5')">5</button>
+            <button class="btn btn-pink" onclick="appendNum('6')">6</button>
+            <button class="btn btn-pink" onclick="setOperator('*')">×</button>
+            <button class="btn btn-pink" onclick="percentage()">%</button>
+
+            <button class="btn btn-purple" onclick="appendNum('1')">1</button>
+            <button class="btn btn-purple" onclick="appendNum('2')">2</button>
+            <button class="btn btn-purple" onclick="appendNum('3')">3</button>
+            <button class="btn btn-purple" onclick="setOperator('-')">-</button>
+            <button class="btn btn-purple" onclick="appendOp('MU')">MU</button>
+
+            <button class="btn btn-blue" onclick="appendNum('0')">0</button>
+            <button class="btn btn-blue" onclick="appendNum('00')">00</button>
+            <button class="btn btn-blue" onclick="appendNum('.')">.</button>
+            <button class="btn btn-blue" onclick="setOperator('+')">+</button>
+            <button class="btn btn-blue" onclick="calculate()">=</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

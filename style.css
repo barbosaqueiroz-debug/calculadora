@@ -1,0 +1,122 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f0f4f8;
+}
+
+/* Corpo Principal da Calculadora */
+.calculator {
+    background-color: #a2d2df;
+    width: 380px;
+    padding: 25px;
+    border-radius: 40px;
+    box-shadow: 
+        inset -5px -5px 15px rgba(0,0,0,0.1),
+        inset 5px 5px 15px rgba(255,255,255,0.4),
+        0 20px 40px rgba(0,0,0,0.15);
+}
+
+/* Tela de Exibição */
+.screen-container {
+    background-color: #7d9ba6;
+    padding: 15px 20px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+    box-shadow: inset 3px 3px 10px rgba(0,0,0,0.2);
+    text-align: right;
+}
+
+#display {
+    width: 100%;
+    height: 50px;
+    background: transparent;
+    border: none;
+    font-size: 2.5rem;
+    color: #1a2f3b;
+    text-align: right;
+    outline: none;
+    font-family: monospace;
+}
+
+/* Painel Superior (Painel Solar + Botões de Limpar) */
+.top-panel {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    padding: 0 5px;
+}
+
+.solar-panel {
+    width: 120px;
+    height: 25px;
+    background: linear-gradient(to right, #4a3728, #6b523e);
+    border-radius: 5px;
+    border: 2px solid #8cb6c2;
+    box-shadow: inset 1px 1px 5px rgba(0,0,0,0.4);
+}
+
+.top-actions {
+    display: flex;
+    gap: 12px;
+}
+
+/* Grade de Botões */
+.buttons-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 14px;
+}
+
+/* Estilização Base dos Botões (Efeito Cilíndrico/3D) */
+.btn {
+    border: none;
+    border-radius: 50%;
+    width: 54px;
+    height: 54px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.1s ease;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #555;
+    position: relative;
+    
+    /* Efeito de profundidade 3D das teclas */
+    box-shadow: 
+        0 6px 0 var(--shadow-color),
+        0 8px 10px rgba(0,0,0,0.15);
+}
+
+.btn:active {
+    transform: translateY(4px);
+    box-shadow: 
+        0 2px 0 var(--shadow-color),
+        0 4px 6px rgba(0,0,0,0.15);
+}
+
+/* Paleta de Cores Pastel para cada categoria */
+.btn-orange { 
+    background-color: #ffaa85; 
+    --shadow-color: #e08e69; 
+    color: #fff; 
+    border-radius: 18px; 
+    width: 54px; 
+    height: 42px;
+}
+.btn-green  { background-color: #cae7b9; --shadow-color: #b0cc9f; }
+.btn-yellow { background-color: #f7ebc1; --shadow-color: #ded1a4; }
+.btn-pink   { background-color: #f9cbd3; --shadow-color: #e0adb6; }
+.btn-purple { background-color: #decbe3; --shadow-color: #c3b0c8; }
+.btn-blue   { background-color: #bfe3e8; --shadow-color: #a4c8cd; }
